@@ -24,8 +24,8 @@ try:
         ).json()
 
         print("City:",place["name"])
-        print("Air_Quality:",air_quality["current"]["pm10"])
-        print("Air_Quality:",air_quality["current"]["pm2_5"])
+        print("pm10:",air_quality["current"]["pm10"])
+        print("pm2.5:",air_quality["current"]["pm2_5"])
 
 
 except requests.exceptions.RequestException:
